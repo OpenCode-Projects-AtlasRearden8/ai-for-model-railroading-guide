@@ -1,0 +1,17 @@
+{
+  "name": "ai-for-model-railroading-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner manual for using AI in model railroading, with NMRA verification steps and printable forms.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "test": "node scripts/build-site.mjs && node --test tests/",
+    "check": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC"
+}

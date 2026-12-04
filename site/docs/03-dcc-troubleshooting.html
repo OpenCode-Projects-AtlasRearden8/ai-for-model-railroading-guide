@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DCC Troubleshooting with AI — AI for Model Railroading</title>
+  <meta name="description" content="A clear, warm, step-by-step beginner manual for using AI in model railroading.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">MR</span> AI for Model Railroading</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../docs/01-start-here.html">Start here</a>
+        <a href="../printables/index.html">Printables</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article class="prose">
+<h1 id="dcc-troubleshooting-with-ai">DCC Troubleshooting with AI</h1>
+<p>DCC problems have a way of feeling personal. One locomotive stalls on one turnout, every other train runs fine, and suddenly the whole layout seems unreliable. The good news is that DCC troubleshooting responds well to a calm, repeatable sequence. AI is useful here because it can help you build that sequence and keep you from skipping the simple checks.</p>
+<p>The bad news is that AI can also suggest something unsafe or wrong with total confidence. This chapter keeps the focus on low-voltage, power-off inspection, one change at a time, and verification against the manufacturer's documentation and NMRA S-9.</p>
+<h2 id="how-dcc-works-in-plain-english">How DCC works in plain English</h2>
+<p>A DCC system sends both power and digital commands over the rails. The command station creates the signal, a booster adds the current, and the decoder inside each locomotive listens for its address and controls the motor, lights, and sound.</p>
+<p>The main parts you will deal with are:</p>
+<ul>
+  <li><strong>Command station.</strong> The brain. It stores addresses and sends commands.</li>
+  <li><strong>Booster.</strong> The muscle. It supplies current to the track.</li>
+  <li><strong>Track bus and feeders.</strong> The wiring that carries power to the rails.</li>
+  <li><strong>Decoder.</strong> The small circuit board inside the locomotive.</li>
+  <li><strong>Programming track.</strong> A separate, low-current track for reading and writing decoder settings.</li>
+</ul>
+<p>Because power and data share the rails, a poor electrical connection can look like a decoder problem, and a decoder problem can look like a track problem. That is why the troubleshooting ladder starts with the simplest physical checks.</p>
+<h2 id="safety-first">Safety first</h2>
+<p>DCC track voltage is low compared with household power, but the current available from a booster can still heat wires, damage electronics, and start a fire if a short is left unattended. Treat the layout with respect.</p>
+<ul>
+  <li><strong>Unplug the command station or booster before touching wiring.</strong> Do not rely on a throttle's stop button.</li>
+  <li><strong>Turn off power before checking continuity, resistance, or track gaps.</strong></li>
+  <li><strong>Never work on household wiring, outlets, or a layout power supply unless you are qualified.</strong> If the problem is upstream of the low-voltage supply, stop and call an electrician.</li>
+  <li><strong>Do not bypass a booster's protection or replace a fuse with a larger one.</strong> The protection is there for a reason.</li>
+  <li><strong>If you smell burning, see smoke, or feel unusual heat, disconnect power immediately.</strong> Do not investigate while it is energized.</li>
+  <li><strong>Keep children and pets away from exposed wiring and tools.</strong></li>
+  <li><strong>Use a lockout note at a club layout</strong> so another member does not restore power while you are under the benchwork.</li>
+</ul>
+<p>The <a href="../printables/safety-checklist.html">safety checklist</a> has a printable version of these checks.</p>
+<h2 id="the-eight-step-troubleshooting-ladder">The eight-step troubleshooting ladder</h2>
+<p>Use the same order every time. It feels slow at first, and then it becomes fast because you stop repeating the same guesses.</p>
+<h3 id="step-1-define-the-symptom-precisely">Step 1: Define the symptom precisely</h3>
+<p>Write one sentence: what happens, where, when, and to which equipment.</p>
+<blockquote><p>Locomotive 412 stalls and stops on Turnout 3 when traveling east, but runs through Turnout 4 and the rest of the main line. Other locomotives cross Turnout 3 without stalling.</p></blockquote>
+<p>A precise symptom tells you what to test and what to ignore.</p>
+<h3 id="step-2-check-the-simple-things">Step 2: Check the simple things</h3>
+<ul>
+  <li>Is the command station on and not in emergency stop?</li>
+  <li>Is the locomotive addressed correctly and selected on the throttle?</li>
+  <li>Are the track and wheels clean?</li>
+  <li>Is the locomotive actually on the rails, with all wheels seated?</li>
+  <li>Is there a foreign object, a piece of ballast, or a wire clipping in the turnout?</li>
+  <li>Did the problem start after a change, such as a new decoder, a new turnout, or a track cleaning?</li>
+</ul>
+<h3 id="step-3-isolate-the-variable">Step 3: Isolate the variable</h3>
+<p>Change one thing at a time:</p>
+<ul>
+  <li>Does a different locomotive stall at the same spot? If yes, the problem is likely track or wiring. If no, the problem is likely the locomotive.</li>
+  <li>Does the same locomotive stall at a different turnout? If yes, the locomotive is suspect. If no, the turnout is suspect.</li>
+  <li>Does the problem follow the locomotive or the location? This single test saves hours.</li>
+</ul>
+<h3 id="step-4-inspect-the-track-and-turnout">Step 4: Inspect the track and turnout</h3>
+<p>With power off, check:</p>
+<ul>
+  <li>Track gauge through the turnout and the surrounding curves.</li>
+  <li>Rail joints and feeders. A loose feeder can cause a stall at one spot.</li>
+  <li>The frog and guard rails. Are they clean, aligned, and free of debris?</li>
+  <li>The point rails. Do they make firm contact with the stock rails?</li>
+  <li>Wheel back-to-back spacing on the locomotive. A wheelset that is too wide or too narrow can pick a frog.</li>
+  <li>Any recent trackwork, glue, or scenery material near the rails.</li>
+</ul>
+<h3 id="step-5-check-the-decoder-and-programming">Step 5: Check the decoder and programming</h3>
+<p>If the locomotive is the suspect, move to the programming track:</p>
+<ul>
+  <li>Read the decoder address and confirm it matches the throttle.</li>
+  <li>Check the manufacturer's manual for the decoder model before changing any CV.</li>
+  <li>Record the current values before you write anything.</li>
+  <li>Try a factory reset only after you have recorded the settings and confirmed that a reset will not erase a custom speed table you need.</li>
+  <li>Check for a loose decoder plug, a pinched wire, or a motor wire touching the frame.</li>
+</ul>
+<h3 id="step-6-check-power-and-wiring">Step 6: Check power and wiring</h3>
+<p>With power off, inspect the bus, feeders, and connectors. Look for loose strands, cold solder joints, and damaged insulation. With power on, use a meter rated for the job and follow the manufacturer's instructions. Do not guess at current capacity. If a booster trips repeatedly, stop and find the short instead of resetting it again.</p>
+<h3 id="step-7-check-configuration">Step 7: Check configuration</h3>
+<p>Some problems are settings, not hardware:</p>
+<ul>
+  <li>Is the locomotive in a consist that is addressing it unexpectedly?</li>
+  <li>Are speed steps matched between throttle and decoder?</li>
+  <li>Did a function remapping change the lights or sound?</li>
+  <li>Is a decoder lock or address conflict involved?</li>
+</ul>
+<h3 id="step-8-document-and-escalate">Step 8: Document and escalate</h3>
+<p>Write down what you tested, what you changed, and what happened. If the problem persists, you now have a clear history to share with a dealer, a club expert, or the manufacturer. That history is also the best prompt you can give an AI.</p>
+<h2 id="a-realistic-example-the-stall-on-turnout-3">A realistic example: the stall on Turnout 3</h2>
+<p>Here is how the ladder works on the symptom from Step 1.</p>
+<p><strong>Step 2:</strong> The command station is on, the address is correct, and the track is clean. The locomotive runs everywhere else.</p>
+<p><strong>Step 3:</strong> A second locomotive crosses Turnout 3 without stalling. The same locomotive crosses Turnout 4 fine. The problem follows the locomotive to Turnout 3 but not to other turnouts. That points to an interaction between this locomotive and this turnout, not a layout-wide power failure.</p>
+<p><strong>Step 4:</strong> With power off, check the wheels. The back-to-back spacing on the front wheelset is slightly wide. The turnout has a plastic frog and the point rail contact looks marginal. The locomotive's pickups rely on the front and rear wheels, and the wide wheelset is not sitting cleanly through the frog.</p>
+<p><strong>Step 5:</strong> The decoder is fine on the programming track. The address reads correctly, and the motor runs smoothly when the locomotive is held in the air with test leads, following the manufacturer's safe procedure.</p>
+<p><strong>Step 6:</strong> The feeder to the turnout is tight. No short is found. The booster is not tripping.</p>
+<p><strong>Step 7:</strong> No consist or speed-step issue.</p>
+<p><strong>Resolution:</strong> Adjust the wheelset to the manufacturer's specification, clean the point rail contact, and add a small feeder to the frog area if the turnout is designed for it. Test again with the same locomotive and a second locomotive. Record the fix.</p>
+<p>Notice that the AI did not need to diagnose the problem alone. It helped generate the test sequence and reminded the modeler to check back-to-back spacing, point rail contact, and feeder integrity. The modeler did the physical inspection and verification.</p>
+<h2 id="prompts-for-dcc-troubleshooting">Prompts for DCC troubleshooting</h2>
+<p>Use a prompt that asks for a sequence and a decision rule, not a single guess:</p>
+<blockquote><p><strong>Situation:</strong> HO scale, DCC, one locomotive stalls on one turnout. Other locomotives cross the turnout fine. The turnout has a plastic frog. I have a multimeter and a programming track. I will not work on live wiring.<br>
+<strong>Ask:</strong> Give me a step-by-step troubleshooting sequence from simplest to most involved.<br>
+<strong>Format:</strong> Number the steps. For each step, tell me what to check, what result points to which cause, and when to stop and ask a professional.<br>
+<strong>Evidence:</strong> Flag any step that must be verified against NMRA S-9 or the decoder manufacturer's manual. Do not suggest testing while the command station is powered.</p></blockquote>
+<p>A second prompt can help you interpret a result:</p>
+<blockquote><p>I measured the track voltage with a meter and got a reading that seems low compared with the manufacturer's specification. Before I change anything, list the possible reasons for a low reading, including meter limitations, and tell me which checks are safe with power off.</p></blockquote>
+<p>A third prompt can help you prepare for a dealer or club expert:</p>
+<blockquote><p>Here is my troubleshooting log. Summarize the symptom, the tests already completed, the results, and the three most likely remaining causes. Keep it under 200 words so I can read it at the club table.</p></blockquote>
+<h2 id="cvs-and-programming-without-fear">CVs and programming without fear</h2>
+<p>A CV, or configuration variable, is a numbered setting inside a decoder. CV 1 is often the short address, CV 29 controls several configuration bits, and many CVs are manufacturer-specific. The exact meaning depends on the decoder.</p>
+<p>Use these rules:</p>
+<ul>
+  <li><strong>Read before you write.</strong> Record the original value.</li>
+  <li><strong>Change one CV at a time.</strong> Test after each change.</li>
+  <li><strong>Use the manufacturer's manual for the specific decoder.</strong> A generic CV chart can be wrong for your model.</li>
+  <li><strong>Do not copy a CV list from a forum without checking the decoder family.</strong> The same number can mean different things.</li>
+  <li><strong>Keep a decoder log.</strong> Write down the locomotive, decoder model, address, and any changed CVs.</li>
+  <li><strong>Reset only with a plan.</strong> A factory reset can erase a carefully tuned speed table.</li>
+</ul>
+<p>AI can explain what a CV does in general terms, but the manufacturer's documentation is the authority for your decoder. If the AI gives a CV value that conflicts with the manual, the manual wins.</p>
+<h2 id="using-a-multimeter-safely">Using a multimeter safely</h2>
+<p>A multimeter is a useful tool, but it is not magic. DCC is not plain DC, so some readings will not match a simple textbook. Use the meter according to its manual and the DCC system manufacturer's instructions.</p>
+<p>Safe habits:</p>
+<ul>
+  <li><strong>Power off for continuity and resistance checks.</strong> Never measure resistance on a live circuit.</li>
+  <li><strong>Use the correct meter setting and range.</strong> If you are not sure, stop and ask.</li>
+  <li><strong>Do not measure household mains voltage.</strong> That is a job for a qualified electrician.</li>
+  <li><strong>Check the meter leads before use.</strong> Cracked insulation or loose probes are a hazard.</li>
+  <li><strong>Keep one hand free when working around energized equipment</strong> as a general safety habit, and never work alone on a risky task.</li>
+  <li><strong>Record the reading and the setting.</strong> A number without a setting is not useful later.</li>
+</ul>
+<p>If a reading does not make sense, do not &quot;fix&quot; the layout to match the meter. Check the meter, the setting, the leads, and the manufacturer's expected value first.</p>
+<h2 id="when-to-stop-and-ask-a-human">When to stop and ask a human</h2>
+<p>Stop troubleshooting and get help if:</p>
+<ul>
+  <li>You smell burning, see smoke, or find heat that should not be there.</li>
+  <li>A booster trips repeatedly after you have looked for a short.</li>
+  <li>You do not understand the wiring, especially if it was installed by someone else.</li>
+  <li>The layout is at a club and other members depend on it.</li>
+  <li>The equipment is under warranty and a repair might void it.</li>
+  <li>The problem involves household wiring or a power supply you cannot identify.</li>
+  <li>You feel tired, rushed, or frustrated. That is when mistakes happen.</li>
+</ul>
+<p>A good club has someone who enjoys this work. Ask them. A good dealer will help you interpret a log. A manufacturer's support line is often better than a forum guess.</p>
+<h2 id="keep-a-maintenance-log">Keep a maintenance log</h2>
+<p>A small log turns a mystery into a history. For each event, record:</p>
+<ul>
+  <li>Date and locomotive or turnout.</li>
+  <li>Symptom in one sentence.</li>
+  <li>Tests performed and results.</li>
+  <li>Change made and result.</li>
+  <li>Source checked, such as the decoder manual or NMRA S-9.</li>
+  <li>Follow-up needed.</li>
+</ul>
+<p>The <a href="../printables/inventory-sheet.html">inventory sheet</a> can hold the equipment list, and a notebook can hold the log. If you prefer a digital file, use the same headings.</p>
+<h2 id="chapter-checklist">Chapter checklist</h2>
+<ul>
+  <li>[ ] I wrote a precise symptom sentence.</li>
+  <li>[ ] I checked the simple things before changing settings.</li>
+  <li>[ ] I isolated whether the problem follows the locomotive or the location.</li>
+  <li>[ ] I inspected track, wheels, and turnout with power off.</li>
+  <li>[ ] I read the decoder manual before changing any CV.</li>
+  <li>[ ] I recorded the test results and the fix.</li>
+  <li>[ ] I stopped and asked a human when the work was beyond my comfort or qualifications.</li>
+</ul>
+<p>Next: <a href="04-historical-research.html">Historical Research with AI</a>.</p>
+    </article>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <span><a href="02-layout-planning.html">&larr; Layout Planning with AI</a></span>
+      <span><a href="04-historical-research.html">Historical Research with AI &rarr;</a></span>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      <p>AI for Model Railroading: A Beginner's Manual. Verify against current NMRA guidance.</p>
+    </div>
+  </footer>
+</body>
+</html>

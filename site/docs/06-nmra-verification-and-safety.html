@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NMRA Verification, Printables, and Safety — AI for Model Railroading</title>
+  <meta name="description" content="A clear, warm, step-by-step beginner manual for using AI in model railroading.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">MR</span> AI for Model Railroading</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../docs/01-start-here.html">Start here</a>
+        <a href="../printables/index.html">Printables</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article class="prose">
+<h1 id="nmra-verification-printables-and-safety">NMRA Verification, Printables, and Safety</h1>
+<p>A good manual should tell you where its advice comes from and where it stops. This chapter does both. It explains how to check layout and DCC decisions against the National Model Railroad Association's published guidance, how to use the printable forms in this manual, and how to keep the workbench and the club layout safe.</p>
+<p>The short version: use AI to plan and organize, use NMRA documents and manufacturer manuals to verify, and use your own eyes and hands to check the physical work. No chat window can inspect a feeder wire or measure a clearance.</p>
+<h2 id="why-the-nmra-matters">Why the NMRA matters</h2>
+<p>The National Model Railroad Association is a volunteer organization that publishes Standards and Recommended Practices for scale, track, wheels, clearances, electrical systems, and digital command control. The point is interoperability: a wheel built to the standard should run on track built to the standard, and a DCC decoder built to the standard should respond to a command station built to the standard.</p>
+<p>Two of the document types matter most here:</p>
+<ul>
+  <li><strong>Standards</strong> are the mandatory technical requirements for interoperability.</li>
+  <li><strong>Recommended Practices</strong> describe good methods and dimensions that go beyond the minimum.</li>
+</ul>
+<p>The NMRA also publishes Technical Notes, Technical Information, and Technical References. TN-9, for example, is a useful wiring reference.</p>
+<p>The NMRA does not replace local electrical codes, manufacturer instructions, or your own judgment. It also does not certify a specific layout. It gives you a common language and a baseline. The official documents are maintained at &lt;https://www.nmra.org/&gt;. Standards are revised, so always check the current version.</p>
+<h2 id="the-standards-and-practices-used-in-this-manual">The standards and practices used in this manual</h2>
+<p>This manual points to a small set of NMRA documents. Each one answers a different kind of question.</p>
+<h3 id="s-1-general-definitions-and-scales">S-1: General definitions and scales</h3>
+<p>Use S-1 for the overview and for the standard scale definitions in S-1.2. When you need to confirm what a scale means or how a manufacturer's &quot;HO&quot; or &quot;N&quot; is defined, start here.</p>
+<h3 id="s-3-trackwork">S-3: Trackwork</h3>
+<p>Use S-3 when you are checking track geometry, flangeways, and the trackwork dimensions that keep wheels on the rails. If a locomotive derails at a turnout, S-3 is one of the places to check after cleaning and inspection.</p>
+<h3 id="s-4-wheels">S-4: Wheels</h3>
+<p>Use S-4 when you are checking wheel profiles, wheel gauge, and the wheel dimensions that interact with the track. A wheelset that is out of specification can derail on track that is otherwise fine.</p>
+<h3 id="rp-7-track-centers-and-obstacle-clearances">RP-7: Track centers and obstacle clearances</h3>
+<p>Use RP-7 when you are placing a station platform, a bridge, a tunnel portal, a signal, or any structure near the track. Clearance problems can look like derailments or damage that appears for no obvious reason. Check the current practice for your scale before you glue the structure down.</p>
+<h3 id="rp-11-curvature-and-rolling-stock">RP-11: Curvature and rolling stock</h3>
+<p>Use RP-11 when you are choosing a minimum radius or checking whether a long car or locomotive will negotiate a curve. Pair it with the manufacturer's stated minimum radius for the specific model.</p>
+<h3 id="rp-2-and-rp-12-gauges-and-turnouts">RP-2 and RP-12: Gauges and turnouts</h3>
+<p>Use RP-2 for standard gauges and RP-12 for turnout geometry and construction guidance. These are especially useful when you are mixing track from different manufacturers or building your own turnouts.</p>
+<h3 id="s-9-electrical-and-dcc">S-9: Electrical and DCC</h3>
+<p>Use S-9 for electrical and digital command control. The S-9 family covers the electrical and communications side of DCC, and TN-9 covers wiring for DC and DCC. It is not a troubleshooting guide for a specific decoder, so pair it with the manufacturer's manual for your command station and decoder.</p>
+<p>The exact document numbers and titles can change, so search the current NMRA site rather than relying on an old forum citation.</p>
+<h2 id="how-to-read-a-standard-without-an-engineering-degree">How to read a standard without an engineering degree</h2>
+<p>You do not need to memorize the documents. You need to find the answer to one question and record it.</p>
+<ol>
+  <li><strong>Find the scope.</strong> The first page usually says what the document covers and what it does not.</li>
+  <li><strong>Note the revision date.</strong> Write it down. &quot;NMRA RP-7, current version as of April 2026&quot; is a useful citation; &quot;the NMRA says&quot; is not.</li>
+  <li><strong>Find the measurement or requirement.</strong> Look for the table, diagram, or paragraph that applies to your scale and situation.</li>
+  <li><strong>Check the tolerance.</strong> A dimension without a tolerance may be a nominal value. The tolerance tells you how much variation is allowed.</li>
+  <li><strong>Compare with your equipment.</strong> Measure the model, the track, or the structure. Do not assume the manufacturer hit the nominal value.</li>
+  <li><strong>Write down what you checked and what you changed.</strong> This is your verification log.</li>
+</ol>
+<p>If the standard and the manufacturer's instructions conflict, stop and ask the manufacturer or a knowledgeable modeler. Do not guess. If the question involves household wiring or a power supply you do not understand, stop and consult a qualified electrician.</p>
+<h2 id="a-verification-log-you-will-actually-use">A verification log you will actually use</h2>
+<p>Keep a simple log in your <code>06-Verification</code> folder. A page per topic is enough. Use these fields:</p>
+<ul>
+  <li><strong>Date:</strong></li>
+  <li><strong>Topic:</strong> trackwork, wheels, clearance, curvature, DCC wiring, decoder setting, historical claim.</li>
+  <li><strong>Document:</strong> NMRA S-1, S-3, S-4, S-9, RP-2, RP-7, RP-11, RP-12, or the manufacturer manual.</li>
+  <li><strong>Version or date:</strong></li>
+  <li><strong>What it says:</strong> a short quote or paraphrase.</li>
+  <li><strong>What I measured or changed:</strong></li>
+  <li><strong>Result:</strong></li>
+  <li><strong>Follow-up:</strong></li>
+</ul>
+<p>An example entry:</p>
+<blockquote><p><strong>Date:</strong> 2026-04-12<br>
+<strong>Topic:</strong> Station platform clearance.<br>
+<strong>Document:</strong> NMRA RP-7, current version checked on the NMRA site.<br>
+<strong>What it says:</strong> the platform must clear the obstacle clearance envelope for the scale.<br>
+<strong>What I measured or changed:</strong> the platform edge was too close at the curve; moved it back 1/4 inch.<br>
+<strong>Result:</strong> a test car with the widest body clears without touching.<br>
+<strong>Follow-up:</strong> check the second platform after the scenery is installed.</p></blockquote>
+<p>That entry is short, specific, and useful. It also gives you something to show a club member who asks why the platform is where it is.</p>
+<h2 id="the-printable-forms">The printable forms</h2>
+<p>The forms are plain HTML pages with a print stylesheet. Open them in a browser and use the <strong>Print this form</strong> button, or press <code>Ctrl+P</code> (<code>Cmd+P</code> on a Mac). Print at 100 percent, not &quot;fit to page,&quot; when you need the grid to be accurate. The forms are designed for US Letter paper and also print on A4 with the browser's fit-to-page setting.</p>
+<h3 id="track-plan-grid">Track-plan grid</h3>
+<p>The <a href="../printables/track-plan-grid.html">track-plan grid</a> has a title block, a 1/4 inch minor grid, a 1 inch major grid, a scale note, and a planning checklist. Page 1 is a room sheet where one major square equals two feet. Page 2 is a detail sheet where one major square equals one foot. Draw the room, the door swing, the aisle, the benchwork, the main line, the turnouts, and the access points.</p>
+<h3 id="inventory-sheet">Inventory sheet</h3>
+<p>The <a href="../printables/inventory-sheet.html">inventory sheet</a> has columns for item ID, description, scale, road name and number, condition, location, acquired date, value, and notes. Use it for locomotives, rolling stock, electronics, tools, and club equipment. Update it when equipment moves or is sold. A current inventory helps with insurance, estate planning, and the annual club audit.</p>
+<h3 id="safety-checklist">Safety checklist</h3>
+<p>The <a href="../printables/safety-checklist.html">safety checklist</a> covers electrical, tool, chemical, workspace, and club checks. Use it for a monthly walkthrough and before a public open house. It is a prompt for your eyes, not a substitute for a licensed inspection.</p>
+<h3 id="budget-worksheet">Budget worksheet</h3>
+<p>The <a href="../printables/budget-worksheet.html">budget worksheet</a> lists income and expense categories with planned and actual columns. Use it for a club year or a personal project. Review it monthly, and keep receipts with it.</p>
+<h3 id="newsletter-planner">Newsletter planner</h3>
+<p>The <a href="../printables/newsletter-planner.html">newsletter planner</a> tracks each item, the owner, the word count, the photo status, the due date, and the privacy check. Use it to run a monthly issue without losing an assignment.</p>
+<h2 id="safety-on-the-layout">Safety on the layout</h2>
+<p>Model railroading is a workshop hobby. The risks are real but manageable. The habits below apply to a home layout, a club layout, and a modular setup at a show.</p>
+<h3 id="electrical-safety">Electrical safety</h3>
+<ul>
+  <li><strong>Unplug the command station or booster before touching wiring.</strong> A stop button is not a disconnect.</li>
+  <li><strong>Do not work on household wiring, outlets, or a power supply unless you are qualified.</strong> Use a licensed electrician for mains work.</li>
+  <li><strong>Use a ground-fault circuit interrupter for tools and outlets in damp areas</strong>, and follow local code.</li>
+  <li><strong>Inspect cords and plugs.</strong> Replace damaged cords instead of taping them.</li>
+  <li><strong>Do not overload power strips.</strong> A daisy chain of strips is a fire risk.</li>
+  <li><strong>Keep boosters and power supplies ventilated.</strong> Do not cover them with scenery or paper.</li>
+  <li><strong>If you smell burning, see smoke, or feel unusual heat, disconnect power and stop.</strong> Do not investigate while energized.</li>
+  <li><strong>Keep a fire extinguisher rated for electrical fires near the layout</strong>, and know how to use it.</li>
+  <li><strong>Keep children and pets away from exposed wiring and tools.</strong></li>
+</ul>
+<h3 id="tools-and-benchwork">Tools and benchwork</h3>
+<ul>
+  <li><strong>Wear eye protection</strong> when cutting, drilling, sanding, or using a rotary tool.</li>
+  <li><strong>Wear a dust mask</strong> when sanding wood, plaster, or resin, and work in a ventilated area.</li>
+  <li><strong>Keep blades sharp.</strong> A dull blade needs more force and slips more easily.</li>
+  <li><strong>Clamp the work.</strong> Do not hold a small piece with your hand while drilling or cutting.</li>
+  <li><strong>Keep a first-aid kit</strong> in the work area and know where it is.</li>
+  <li><strong>Store sharp tools</strong> with the blade guarded or retracted.</li>
+  <li><strong>Lift with your legs</strong>, not your back, when moving benchwork or a module.</li>
+</ul>
+<h3 id="chemicals-and-adhesives">Chemicals and adhesives</h3>
+<ul>
+  <li><strong>Read the safety data sheet</strong> for adhesives, paints, solvents, and resin products.</li>
+  <li><strong>Ventilate</strong> when using solvent-based products, and follow the manufacturer's instructions.</li>
+  <li><strong>Wear gloves and eye protection</strong> when the product calls for it.</li>
+  <li><strong>Store chemicals</strong> in their original containers, away from heat, children, and pets.</li>
+  <li><strong>Do not eat or drink at the workbench.</strong></li>
+  <li><strong>Dispose of waste</strong> according to local rules, not down the drain.</li>
+</ul>
+<h3 id="workspace">Workspace</h3>
+<ul>
+  <li><strong>Keep aisles clear.</strong> A trip over a box is the most common layout injury.</li>
+  <li><strong>Light the work area well.</strong> Shadows hide small parts and damage.</li>
+  <li><strong>Keep exits and electrical panels clear.</strong></li>
+  <li><strong>Use a sturdy step stool</strong>, not a chair, for high shelves.</li>
+  <li><strong>Keep the floor dry.</strong> Wipe up spills immediately.</li>
+  <li><strong>Take breaks.</strong> Fatigue causes mistakes with tools and wiring.</li>
+  <li><strong>Label the emergency shutoff</strong> for the layout power.</li>
+</ul>
+<h3 id="club-and-show-safety">Club and show safety</h3>
+<ul>
+  <li><strong>Use a lockout note</strong> when you are working under a club layout so no one restores power.</li>
+  <li><strong>Work with a buddy</strong> on risky tasks, especially at a show or a modular setup.</li>
+  <li><strong>Keep a sign-in sheet and an emergency contact list</strong> in a secure place, not in a public newsletter.</li>
+  <li><strong>Brief helpers</strong> on the layout power, the aisles, and the fire exits.</li>
+  <li><strong>Keep the public behind a barrier</strong> at open houses, and do not let visitors handle locomotives or power tools.</li>
+  <li><strong>Have a first-aid kit and a fire extinguisher</strong> at the venue.</li>
+  <li><strong>Follow the venue's rules</strong> for load-in, load-out, and electrical service.</li>
+</ul>
+<h3 id="accessibility-and-low-energy-days">Accessibility and low-energy days</h3>
+<p>A layout should fit the person building it. If you have limited reach, arthritis, low vision, or low energy, plan for it:</p>
+<ul>
+  <li><strong>Seat height and task lighting</strong> make long sessions easier.</li>
+  <li><strong>Reach limits</strong> should drive the benchwork depth. A layout you cannot reach is a layout you cannot maintain.</li>
+  <li><strong>Keep frequently used tools within arm's reach.</strong></li>
+  <li><strong>Break work into short sessions</strong> and stop before fatigue.</li>
+  <li><strong>Use hearing protection</strong> around noisy tools, and protect your eyes even for a &quot;quick&quot; cut.</li>
+  <li><strong>Ask for help</strong> with heavy lifting or overhead work.</li>
+</ul>
+<h3 id="what-this-manual-cannot-do">What this manual cannot do</h3>
+<p>This manual is educational. It is not a substitute for the current NMRA standards, the manufacturer's instructions, local electrical and fire codes, or a qualified electrician. It is not medical advice. If a task feels beyond your training or your comfort, stop and get qualified help.</p>
+<h2 id="a-ten-minute-monthly-safety-walkthrough">A ten-minute monthly safety walkthrough</h2>
+<p>Use the <a href="../printables/safety-checklist.html">safety checklist</a> and walk the layout with the power off.</p>
+<ol>
+  <li>Look for damaged cords, loose plugs, and overloaded strips.</li>
+  <li>Check that the command station and booster have ventilation.</li>
+  <li>Clear the aisles and the exit path.</li>
+  <li>Check that the fire extinguisher is in place and charged.</li>
+  <li>Look for loose tools, sharp edges, and spilled liquids.</li>
+  <li>Check that chemical containers are closed and stored properly.</li>
+  <li>Check that children and pets cannot reach exposed wiring.</li>
+  <li>Confirm the emergency shutoff is labeled and accessible.</li>
+  <li>Note anything that needs repair, and fix it before the next session.</li>
+  <li>Date and initial the checklist.</li>
+</ol>
+<h2 id="final-verification-checklist">Final verification checklist</h2>
+<ul>
+  <li>[ ] I checked the current NMRA document for every track, clearance, scale, and DCC decision that matters.</li>
+  <li>[ ] I checked the manufacturer's manual for my specific equipment.</li>
+  <li>[ ] I recorded the date, document, and change in a verification log.</li>
+  <li>[ ] I printed the forms at 100 percent when accuracy matters.</li>
+  <li>[ ] I completed the safety walkthrough before the first run and before a public event.</li>
+  <li>[ ] I removed private data from anything I share or publish.</li>
+  <li>[ ] I know when to stop and ask a qualified human.</li>
+</ul>
+<h2 id="chapter-checklist">Chapter checklist</h2>
+<ul>
+  <li>[ ] I know the difference between an NMRA Standard and a Recommended Practice.</li>
+  <li>[ ] I know which of S-1, S-3, S-4, S-9, RP-2, RP-7, RP-11, and RP-12 applies to my question.</li>
+  <li>[ ] I have a verification log with at least one entry.</li>
+  <li>[ ] I have printed the forms I need.</li>
+  <li>[ ] I have a monthly safety habit.</li>
+  <li>[ ] I have shared the privacy rules with anyone who helps on the layout.</li>
+</ul>
+<p>Return to <a href="01-start-here.html">Start Here</a>, or open the <a href="../printables/track-plan-grid.html">printables</a> and begin.</p>
+    </article>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <span><a href="05-club-newsletters-and-budgets.html">&larr; Club Newsletters and Budgets</a></span>
+      <span><a href="../printables/index.html">Printable forms &rarr;</a></span>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      <p>AI for Model Railroading: A Beginner's Manual. Verify against current NMRA guidance.</p>
+    </div>
+  </footer>
+</body>
+</html>

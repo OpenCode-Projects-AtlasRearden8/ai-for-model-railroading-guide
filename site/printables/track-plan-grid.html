@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track-Plan Grid — AI for Model Railroading</title>
+  <link rel="stylesheet" href="../assets/print.css">
+</head>
+<body>
+  <header class="form-header">
+    <h1>Track-Plan Grid</h1>
+    <p class="subtitle">Room sheet and detail sheet for planning a model railroad layout. Print at 100 percent.</p>
+    <button class="print-button no-print" type="button" onclick="window.print()">Print this form</button>
+  </header>
+
+  <div class="instructions">
+    <strong>How to use this form</strong>
+    <ul>
+      <li>Print both pages at 100 percent on US Letter paper. Do not use fit-to-page for the grid.</li>
+      <li>Page 1: one major square equals two feet. Page 2: one major square equals one foot.</li>
+      <li>Draw the door swing, closet, utilities, and access before drawing track. Write the scale and date in the title block.</li>
+    </ul>
+  </div>
+
+  <section aria-labelledby="room-sheet">
+    <h2 id="room-sheet">Page 1: Room and aisle plan</h2>
+    <div class="title-block">
+      <div class="field"><span>Project or club</span></div>
+      <div class="field"><span>Scale</span></div>
+      <div class="field"><span>Date</span></div>
+    </div>
+    <div class="grid" role="img" aria-label="Blank planning grid. Each small square is one quarter inch; each major square is one inch and represents two feet."></div>
+    <div class="legend">
+      <span>Minor square: 6 inches</span>
+      <span>Major square: 2 feet</span>
+      <span>Mark: door swing, aisle, benchwork, access hatch</span>
+    </div>
+    <h3>Room-sheet checklist</h3>
+    <ul class="checklist">
+      <li>Inside dimensions measured; door and closet swings clear.</li>
+      <li>Aisle at least 30 inches; back of layout reachable or served by an access hatch.</li>
+      <li>Electrical panel, outlets, and utilities marked and kept clear.</li>
+    </ul>
+  </section>
+
+  <section class="page-break" aria-labelledby="detail-sheet">
+    <h2 id="detail-sheet">Page 2: Track and industry detail</h2>
+    <div class="title-block">
+      <div class="field"><span>Area or town</span></div>
+      <div class="field"><span>Minimum radius</span></div>
+      <div class="field"><span>Date</span></div>
+    </div>
+    <div class="grid" role="img" aria-label="Blank planning grid. Each small square is one quarter inch; each major square is one inch and represents one foot."></div>
+    <div class="legend">
+      <span>Minor square: 3 inches</span>
+      <span>Major square: 1 foot</span>
+      <span>Mark: track centerline, turnout, structure, clearance line</span>
+    </div>
+    <h3>Detail-sheet checklist</h3>
+    <ul class="checklist">
+      <li>Minimum radius checked against the manufacturer and NMRA RP-11.</li>
+      <li>Turnout footprints and RP-7 clearances drawn at plan scale.</li>
+      <li>Every turnout and industry labeled; hidden track has access.</li>
+    </ul>
+  </section>
+
+  <footer class="form-footer">
+    <p>From <em>AI for Model Railroading: A Beginner's Manual</em> by Asdale Dynamics, LLC. Verify track, clearance, and DCC decisions against current NMRA guidance and manufacturer documentation.</p>
+  </footer>
+</body>
+</html>

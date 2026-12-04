@@ -1,0 +1,359 @@
+:root {
+  color-scheme: light;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #9aa5b1;
+  --accent: #8a4b1f;
+  --paper: #ffffff;
+  --tint: #f7f3ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #e9e4da;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 8.5in;
+  padding: 0.55in;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 11pt;
+  line-height: 1.4;
+}
+
+header.form-header {
+  border-bottom: 3px solid var(--accent);
+  margin-bottom: 0.18in;
+  padding-bottom: 0.1in;
+}
+
+h1 {
+  margin: 0 0 0.05in;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22pt;
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 0.22in 0 0.08in;
+  font-size: 13pt;
+  color: var(--accent);
+}
+
+h3 {
+  margin: 0.14in 0 0.05in;
+  font-size: 11pt;
+}
+
+p {
+  margin: 0 0 0.09in;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10.5pt;
+}
+
+.instructions {
+  margin: 0 0 0.14in;
+  padding: 0.08in 0.11in;
+  border-left: 4px solid var(--accent);
+  background: var(--tint);
+  font-size: 10pt;
+}
+
+.instructions ul {
+  margin: 0.04in 0 0;
+  padding-left: 0.2in;
+}
+
+button.print-button {
+  margin: 0.1in 0 0;
+  padding: 0.08in 0.16in;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.print-button:hover {
+  background: #6d3a17;
+}
+
+.title-block {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.08in 0.16in;
+  margin: 0 0 0.12in;
+  font-size: 10pt;
+}
+
+.field {
+  border-bottom: 1px solid var(--line);
+  padding: 0.04in 0 0.02in;
+  min-height: 0.28in;
+}
+
+.field span {
+  display: block;
+  color: var(--muted);
+  font-size: 8pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.grid {
+  width: 100%;
+  height: 6in;
+  border: 2px solid var(--ink);
+  background-color: #fff;
+  background-image:
+    linear-gradient(to right, #d7dce1 1px, transparent 1px),
+    linear-gradient(to bottom, #d7dce1 1px, transparent 1px),
+    linear-gradient(to right, #6b7785 1px, transparent 1px),
+    linear-gradient(to bottom, #6b7785 1px, transparent 1px);
+  background-size:
+    0.25in 0.25in,
+    0.25in 0.25in,
+    1in 1in,
+    1in 1in;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.08in 0.2in;
+  margin: 0.1in 0 0;
+  font-size: 9pt;
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.08in 0 0.16in;
+  font-size: 8.5pt;
+}
+
+th,
+td {
+  border: 1px solid var(--line);
+  padding: 0.05in 0.05in;
+  vertical-align: top;
+  text-align: left;
+}
+
+th {
+  background: var(--tint);
+  font-size: 7.5pt;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+td {
+  height: 0.3in;
+}
+
+td.amount {
+  width: 1.05in;
+  text-align: right;
+}
+
+tbody tr:nth-child(even) td {
+  background: #fbfaf7;
+}
+
+.checklist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checklist li {
+  position: relative;
+  margin: 0 0 0.07in;
+  padding-left: 0.28in;
+  break-inside: avoid;
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.02in;
+  width: 0.16in;
+  height: 0.16in;
+  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+}
+
+.checklist li strong {
+  font-weight: 600;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.18in;
+}
+
+.note {
+  margin: 0.12in 0 0;
+  padding: 0.08in 0.1in;
+  border: 1px solid var(--line);
+  background: var(--tint);
+  font-size: 9pt;
+}
+
+footer.form-footer {
+  margin-top: 0.18in;
+  padding-top: 0.08in;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 8.5pt;
+}
+
+a {
+  color: var(--accent);
+}
+
+@page {
+  size: letter;
+  margin: 0.35in;
+}
+
+@media print {
+  html {
+    background: #fff;
+  }
+
+  body {
+    max-width: none;
+    padding: 0;
+    font-size: 9pt;
+    line-height: 1.3;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  header.form-header {
+    margin-bottom: 0.12in;
+    padding-bottom: 0.06in;
+  }
+
+  h1 {
+    font-size: 18pt;
+  }
+
+  .subtitle {
+    font-size: 9pt;
+  }
+
+  .instructions {
+    margin-bottom: 0.1in;
+    padding: 0.06in 0.09in;
+    font-size: 8.5pt;
+  }
+
+  h2 {
+    margin: 0.14in 0 0.05in;
+    font-size: 11.5pt;
+  }
+
+  h3 {
+    margin: 0.08in 0 0.03in;
+    font-size: 9.5pt;
+  }
+
+  .title-block {
+    gap: 0.04in 0.12in;
+    margin-bottom: 0.08in;
+    font-size: 8.5pt;
+  }
+
+  .field {
+    min-height: 0.24in;
+  }
+
+  .grid {
+    height: 5.6in;
+  }
+
+  .legend {
+    margin-top: 0.06in;
+    font-size: 8pt;
+  }
+
+  table {
+    margin: 0.05in 0 0.1in;
+    font-size: 8pt;
+  }
+
+  th,
+  td {
+    padding: 0.03in 0.04in;
+  }
+
+  td {
+    height: 0.24in;
+  }
+
+  .checklist li {
+    margin-bottom: 0.04in;
+    padding-left: 0.24in;
+  }
+
+  .two-col {
+    gap: 0.12in;
+  }
+
+  .note {
+    margin-top: 0.08in;
+    padding: 0.06in 0.08in;
+    font-size: 8pt;
+  }
+
+  footer.form-footer {
+    margin-top: 0.1in;
+    padding-top: 0.05in;
+    font-size: 7.5pt;
+  }
+
+  table,
+  .checklist li,
+  .note {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
+
+.page-break {
+  break-before: page;
+}
+
+@media print {
+  .page-break {
+    break-before: page;
+  }
+}
