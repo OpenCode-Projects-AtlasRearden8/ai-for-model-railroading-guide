@@ -15,7 +15,7 @@ Two of the document types matter most here:
 
 The NMRA also publishes Technical Notes, Technical Information, and Technical References. TN-9, for example, is a useful wiring reference.
 
-The NMRA does not replace local electrical codes, manufacturer instructions, or your own judgment. It also does not certify a specific layout. It gives you a common language and a baseline. The official documents are maintained at <https://www.nmra.org/>. Standards are revised, so always check the current version.
+The NMRA does not replace local electrical codes, manufacturer instructions, or your own judgment. It also does not certify a specific layout. It gives you a common language and a baseline. The official documents are maintained at <https://www.nmra.org/>; start at the Standards & Recommended Practices index at <https://www.nmra.org/index-nmra-standards-and-recommended-practices>. Standards are revised, so always check the current version.
 
 ## The standards and practices used in this manual
 
@@ -101,9 +101,17 @@ The [track-plan grid](../printables/track-plan-grid.html) has a title block, a 1
 
 The [inventory sheet](../printables/inventory-sheet.html) has columns for item ID, description, scale, road name and number, condition, location, acquired date, value, and notes. Use it for locomotives, rolling stock, electronics, tools, and club equipment. Update it when equipment moves or is sold. A current inventory helps with insurance, estate planning, and the annual club audit.
 
+### DCC troubleshooting log
+
+The [DCC troubleshooting log](../printables/dcc-troubleshooting-log.html) records the symptom, the tests, the readings, what each result points to, and the source you checked. Use it for a stall, a programming problem, or a booster trip. Keep it with the decoder manual so the next session starts with history instead of guesswork.
+
+### Research source log
+
+The [research source log](../printables/research-source-log.html) records the research question, each source, the source type, the date accessed, what it proves, the confidence level, and image permission. Use it when a historical detail will appear on the layout or in a club newsletter. It also separates documented, inferred, and invented details.
+
 ### Safety checklist
 
-The [safety checklist](../printables/safety-checklist.html) covers electrical, tool, chemical, workspace, and club checks. Use it for a monthly walkthrough and before a public open house. It is a prompt for your eyes, not a substitute for a licensed inspection.
+The [safety checklist](../printables/safety-checklist.html) covers electrical, tool, chemical, workspace, club, and accessibility checks. Use it for a monthly walkthrough and before a public open house. It is a prompt for your eyes, not a substitute for a licensed inspection.
 
 ### Budget worksheet
 

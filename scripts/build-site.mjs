@@ -371,6 +371,16 @@ async function main() {
       description: "Locomotives, rolling stock, electronics, tools, and club equipment.",
     },
     {
+      file: "dcc-troubleshooting-log.html",
+      title: "DCC troubleshooting log",
+      description: "A test-by-test record for a stall, a programming problem, or a booster trip.",
+    },
+    {
+      file: "research-source-log.html",
+      title: "Research source log",
+      description: "Citations, confidence, and image permissions for historical research.",
+    },
+    {
       file: "safety-checklist.html",
       title: "Safety checklist",
       description: "A monthly electrical, tool, chemical, workspace, club, and accessibility walkthrough.",

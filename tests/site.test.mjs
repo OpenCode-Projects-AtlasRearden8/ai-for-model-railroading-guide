@@ -82,14 +82,18 @@ test("LICENSE has the exact MIT copyright line", async () => {
   assert.match(license, /Permission is hereby granted, free of charge/);
 });
 
-test("README has Usage, commands, credit, and the copyright notice", async () => {
+test("README has a beginner on-ramp, Usage, commands, credit, and the copyright notice", async () => {
   const readme = await read("README.md");
-  assert.match(readme, /^## Usage$/m);
+  for (const heading of ["Quick start", "Who this is for", "What you need", "Usage", "Project layout", "What this manual is not", "Testing and verification"]) {
+    assert.match(readme, new RegExp(`^## ${heading}$`, "m"), `README missing ${heading}`);
+  }
+  assert.match(readme, /Seven printable forms/);
   assert.match(readme, /npm run build/);
   assert.match(readme, /npm test/);
   assert.match(readme, /python3 -m http\.server 8000 --directory site/);
   assert.match(readme, /Asdale Dynamics, LLC/);
   assert.match(readme, /Copyright \(c\) 2026 Asdale Dynamics, LLC/);
+  assert.match(readme, /STATUS\.md/);
 });
 
 test("the manual has at least three substantial chapters and 3000+ words", async () => {
@@ -132,6 +136,14 @@ test("the manual covers every promised topic", async () => {
   }
 });
 
+test("every chapter ends with a practical checklist", async () => {
+  const files = (await fs.readdir(docsDir)).filter((file) => file.endsWith(".md"));
+  for (const file of files) {
+    const text = await fs.readFile(path.join(docsDir, file), "utf8");
+    assert.match(text, /^## (Chapter checklist|Final verification checklist)$/m, `${file} needs a closing checklist`);
+  }
+});
+
 test("every local Markdown link resolves", async () => {
   const markdownFiles = [
     path.join(root, "README.md"),
@@ -156,6 +168,8 @@ test("printable forms exist, link their stylesheet, and contain working controls
   const expected = [
     "track-plan-grid.html",
     "inventory-sheet.html",
+    "dcc-troubleshooting-log.html",
+    "research-source-log.html",
     "safety-checklist.html",
     "budget-worksheet.html",
     "newsletter-planner.html",
@@ -176,6 +190,7 @@ test("printable forms exist, link their stylesheet, and contain working controls
     const html = await fs.readFile(path.join(printablesDir, file), "utf8");
     assert.match(html, /window\.print\(\)/, `${file} needs a print button`);
     assert.match(html, /assets\/print\.css/, `${file} needs the print stylesheet`);
+    assert.match(html, /Asdale Dynamics, LLC/, `${file} needs the publisher credit`);
   }
 });
 
@@ -188,6 +203,16 @@ test("the required printable content is present", async () => {
   const inventory = await fs.readFile(path.join(printablesDir, "inventory-sheet.html"), "utf8");
   for (const heading of ["ID", "Description", "Scale", "Condition", "Location", "Value", "Notes"]) {
     assert.match(inventory, new RegExp(`>${heading}<`), `inventory missing ${heading}`);
+  }
+
+  const dcc = await fs.readFile(path.join(printablesDir, "dcc-troubleshooting-log.html"), "utf8");
+  for (const term of ["Symptom", "Test or check", "Source checked", "Stop and ask a qualified human"]) {
+    assert.ok(dcc.includes(term), `DCC log missing ${term}`);
+  }
+
+  const research = await fs.readFile(path.join(printablesDir, "research-source-log.html"), "utf8");
+  for (const term of ["Research question", "Source / citation", "Confidence", "Permission / credit"]) {
+    assert.ok(research.includes(term), `research log missing ${term}`);
   }
 
   const safety = await fs.readFile(path.join(printablesDir, "safety-checklist.html"), "utf8");
@@ -209,7 +234,17 @@ test("the required printable content is present", async () => {
 test("the static site is built and every local link resolves", async () => {
   assert.ok(await exists(path.join(siteDir, "index.html")), "run npm run build first");
   assert.ok(await exists(path.join(siteDir, "docs", "01-start-here.html")));
-  assert.ok(await exists(path.join(siteDir, "printables", "track-plan-grid.html")));
+  for (const file of [
+    "track-plan-grid.html",
+    "inventory-sheet.html",
+    "dcc-troubleshooting-log.html",
+    "research-source-log.html",
+    "safety-checklist.html",
+    "budget-worksheet.html",
+    "newsletter-planner.html",
+  ]) {
+    assert.ok(await exists(path.join(siteDir, "printables", file)), `site missing ${file}`);
+  }
 
   const htmlFiles = (await walk(siteDir)).filter((file) => file.endsWith(".html"));
   assert.ok(htmlFiles.length >= 8, `expected a complete site, found ${htmlFiles.length} pages`);
@@ -225,6 +260,21 @@ test("the static site is built and every local link resolves", async () => {
       const target = path.resolve(path.dirname(file), cleanLink(link));
       assert.ok(await exists(target), `${path.relative(root, file)} links to missing ${link}`);
     }
+  }
+});
+
+test("the site index links all seven printable forms", async () => {
+  const index = await fs.readFile(path.join(siteDir, "index.html"), "utf8");
+  for (const file of [
+    "track-plan-grid.html",
+    "inventory-sheet.html",
+    "dcc-troubleshooting-log.html",
+    "research-source-log.html",
+    "safety-checklist.html",
+    "budget-worksheet.html",
+    "newsletter-planner.html",
+  ]) {
+    assert.ok(index.includes(file), `site index missing ${file}`);
   }
 });
 
@@ -266,7 +316,7 @@ test("STATUS.md records the build, run steps, verification, and gaps", async () 
     assert.ok(status.includes(heading), `STATUS.md missing ${heading}`);
   }
   assert.match(status, /npm test/);
-  assert.match(status, /13 tests passed/);
+  assert.match(status, /\d+ tests passed/);
 });
 
 test("no GitHub Actions workflow is present", async () => {

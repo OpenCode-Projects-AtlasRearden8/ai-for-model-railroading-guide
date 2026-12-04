@@ -119,6 +119,34 @@ AI chats are convenient, and convenience is exactly why private information slip
 
 This is not about paranoia. It is about keeping the club's trust and your family's privacy while still getting help with the hobby.
 
+## Turn a binder page or forum thread into a prompt
+
+Your binder is an asset, but a page of wiring notes or a saved forum thread is not a prompt. It is raw material. The useful move is to translate it into a short, factual description that the AI can work with and you can check.
+
+### From a wiring diagram
+
+1. **Remove private labels.** Cover names, phone numbers, addresses, gate codes, and club roster notes. The AI does not need them.
+2. **List the components you can identify.** Command station, booster, track bus, feeders, reversing section, turnout frog, occupancy detector, stationary decoder.
+3. **Describe the power path in words.** For example: "Wall outlet to power supply, power supply to command station, command station to booster, booster to a track bus under the layout, bus to feeders at six locations."
+4. **State the symptom and what you have already tested.** "Locomotive A stalls on Turnout 3; other locomotives cross it; track is clean; booster does not trip."
+5. **Ask for a safe test sequence and a list of what each reading would mean.** Then verify the steps against the manufacturer's diagram and NMRA S-9 or TN-9.
+
+### From a forum thread
+
+1. **Note the date, scale, system, and whether the problem was solved.** A 2009 thread about a different command station may not apply.
+2. **Copy only the relevant paragraphs.** Remove names, signatures, email addresses, and club details.
+3. **Ask the AI to separate diagnosis from speculation.** A useful request is: "Summarize the proposed cause, the test that confirmed it, and what remains unverified."
+4. **Check the resolution against a current source.** The thread is a lead, not a standard.
+
+Here is a prompt that works for either case:
+
+> **Situation:** I have notes from a club work session about a DCC stall on one turnout. The notes say the locomotive stalls only on Turnout 3, other locomotives cross it, the track is clean, and the booster does not trip. I have a multimeter and the decoder manual. I will not work on live wiring.
+> **Ask:** Turn these notes into a safe troubleshooting plan. Separate what is known from what is assumed, and list the tests in the order you would do them.
+> **Format:** A numbered plan with the expected result and the next step for each test.
+> **Evidence:** Flag every claim that must be checked against the decoder manual or NMRA S-9, and tell me when to stop and ask a qualified person.
+
+That prompt respects the binder, protects the club, and gives you a plan you can actually follow.
+
 ## Verify before you build
 
 Every chapter includes a verification step. The pattern is the same:
@@ -129,7 +157,7 @@ Every chapter includes a verification step. The pattern is the same:
 4. **Write down what you checked.** A short note is enough: "Checked NMRA S-9.1 on 2026-04-12; confirmed the command station output is within the manufacturer's stated range."
 5. **Change the plan if the source disagrees.** The source wins.
 
-The NMRA documents used in this manual are S-1 for general definitions and standard scales, S-3 for trackwork, S-4 for wheels, S-9 for electrical and DCC, RP-7 for track centers and obstacle clearances, RP-11 for curvature, and RP-2 for standard gauges. The official documents are at <https://www.nmra.org/>. The manual summarizes and points; it does not replace them.
+The NMRA documents used in this manual are S-1 for general definitions and standard scales, S-3 for trackwork, S-4 for wheels, S-9 for electrical and DCC, RP-2 for standard gauges, RP-7 for track centers and obstacle clearances, RP-11 for curvature, RP-12 for turnouts, and TN-9 for wiring. The official documents are at <https://www.nmra.org/>. The manual summarizes and points; it does not replace them.
 
 ## When the AI is wrong
 

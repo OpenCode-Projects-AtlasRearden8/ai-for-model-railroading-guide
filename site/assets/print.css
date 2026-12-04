@@ -112,6 +112,10 @@ button.print-button:hover {
   text-transform: uppercase;
 }
 
+.field.wide {
+  grid-column: 1 / -1;
+}
+
 .grid {
   width: 100%;
   height: 6in;

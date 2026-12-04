@@ -152,7 +152,7 @@ Use a simple page for each research question:
 - **Open questions:**
 - **Next visit or search:**
 
-The [inventory sheet](../printables/inventory-sheet.html) is designed for equipment, but the same column discipline works for a research log. A notebook with a page per question is even better.
+The [research source log](../printables/research-source-log.html) is built for this page. A notebook with one page per question works too, as long as you keep the same column discipline.
 
 ## Chapter checklist
 

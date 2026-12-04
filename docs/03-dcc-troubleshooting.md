@@ -18,6 +18,37 @@ The main parts you will deal with are:
 
 Because power and data share the rails, a poor electrical connection can look like a decoder problem, and a decoder problem can look like a track problem. That is why the troubleshooting ladder starts with the simplest physical checks.
 
+## Read a wiring diagram in plain English
+
+If you inherited a club layout or bought a used system, the wiring diagram can look like a plate of spaghetti. You do not need to understand every symbol at once. Trace the power path first.
+
+A typical DCC power path looks like this:
+
+1. **Wall outlet to power supply.** The supply converts household power to the low voltage the command station needs.
+2. **Power supply to command station.** The command station creates the digital signal.
+3. **Command station to booster.** The booster adds current for the track.
+4. **Booster to track bus.** The bus is the heavy pair of wires that carries power around the layout.
+5. **Track bus to feeders.** Feeders are the short wires that connect the bus to the rails.
+6. **Rails to locomotive.** The decoder in the locomotive picks up power and commands from the rails.
+
+Once you can trace that path, label the extra parts:
+
+- **Gaps and insulated joiners.** These separate power districts or create a reversing section.
+- **Reversing section.** A length of track where the polarity must flip when a train crosses the gap. It needs its own controller or module.
+- **Turnout frog.** The frog may be plastic, powered, or switched by a relay or stationary decoder.
+- **Occupancy detectors.** These sense current in a block and report to a signal or computer system.
+- **Stationary decoders.** These control turnouts or signals from the throttle.
+- **Circuit breakers.** These protect a power district and can trip before the booster does.
+
+Use AI to turn the diagram into a component list and a safe test plan, not to identify a terminal from a blurry photo. Ask for the power path in plain English, then verify the wire colors and terminal numbers against the manufacturer's manual.
+
+> **Situation:** I have a used HO DCC layout with a command station, one booster, a track bus, and a reversing section. The previous owner left a wiring diagram with labels I do not understand. I will keep the power off while inspecting.
+> **Ask:** Give me a plain-English checklist to trace the power path and label the components. Then list the safe, power-off checks I can do before the first run.
+> **Format:** Two sections: "Power path" and "Power-off checks." Number each step.
+> **Evidence:** Tell me which wire colors and terminal numbers I must confirm in the manufacturer's manual, and which checks belong in NMRA S-9 or TN-9.
+
+That prompt gives you a map. It does not replace the manual, the meter, or a careful look under the benchwork.
+
 ## Safety first
 
 DCC track voltage is low compared with household power, but the current available from a booster can still heat wires, damage electronics, and start a fire if a short is left unattended. Treat the layout with respect.
@@ -191,7 +222,7 @@ A small log turns a mystery into a history. For each event, record:
 - Source checked, such as the decoder manual or NMRA S-9.
 - Follow-up needed.
 
-The [inventory sheet](../printables/inventory-sheet.html) can hold the equipment list, and a notebook can hold the log. If you prefer a digital file, use the same headings.
+The [inventory sheet](../printables/inventory-sheet.html) can hold the equipment list, and the [DCC troubleshooting log](../printables/dcc-troubleshooting-log.html) gives the test history a consistent page. If you prefer a digital file, use the same headings.
 
 ## Chapter checklist
 
